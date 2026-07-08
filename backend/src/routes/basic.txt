@@ -1,0 +1,14 @@
+routes do not contain business logic
+
+Routes only answer one question:
+"If this URL is requested, which controller should handle it?"
+
+Routes don't process data.
+
+Routes don't talk to the database.
+
+Routes don't call AI.
+
+They simply forward the request.
+
+we can do everything inside the app.js file but we dont as it will have 1000+ lines of code which then will become difficult to maintain
