@@ -1,22 +1,10 @@
 const express = require("express");
 
-// Create Router
 const router = express.Router();
 
-/*
-----------------------------------------
-Authentication Routes
-----------------------------------------
-*/
+const authController = require("../controllers/auth.controller");
 
-// Login Route
-router.get("/login", (req, res) => {
-    res.send("Login Route");
-});
+router.post("/register", authController.register);
+router.post("/login", authController.login);
 
-// Register Route
-router.get("/register", (req, res) => {
-    res.send("Register Route");
-});
-
-module.exports = router;    
+module.exports = router;

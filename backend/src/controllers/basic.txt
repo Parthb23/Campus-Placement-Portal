@@ -1,0 +1,26 @@
+router.post("/login", async (req, res) => {
+
+    // Validate Email
+
+    // Validate Password
+
+    // Check if user exists
+
+    // Compare Password
+
+    // Generate JWT
+
+    // Update Last Login
+
+    // Return Token
+
+    // Handle Errors
+
+});
+
+
+this was the main problem in route so that we created controllers.
+only req is seen by the route and it is then handled by the controllers
+
+the route says: someone wants to login
+the controllers say: ok ill handle it
